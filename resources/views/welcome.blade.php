@@ -12,32 +12,39 @@
         html, body {
             margin: 0;
             padding: 0;
-            min-height: 100vh;
+            height: 100dvh;
             width: 100%;
+            overflow: hidden;
             background-color: #f8fafc;
             color: #0f172a;
             font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
-            line-height: 1.6;
+            line-height: 1.45;
         }
 
         .page-center {
-            min-height: 100vh;
+            height: 100dvh;
             width: 100%;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px 16px;
+            padding: 14px 16px;
         }
 
         .ad-card {
             width: 100%;
-            max-width: 780px;
+            max-width: 820px;
+            max-height: 100%;
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            border-radius: 20px;
-            padding: 28px 24px;
-            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+            border-radius: 18px;
+            padding: 18px 20px;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
             text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
         }
 
         .badge {
@@ -45,31 +52,31 @@
             background: #fef3c7;
             color: #92400e;
             border: 1px solid #fde68a;
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 700;
-            padding: 5px 14px;
+            padding: 3px 12px;
             border-radius: 999px;
-            margin-bottom: 12px;
         }
 
         .ad-title {
-            margin: 0 0 8px;
-            font-size: 28px;
+            margin: 0;
+            font-size: clamp(20px, 2.8vw, 26px);
             font-weight: 800;
             color: #0f172a;
         }
 
         .ad-subtitle {
-            margin: 0 auto 22px;
-            max-width: 600px;
-            font-size: 15px;
+            margin: 0;
+            max-width: 620px;
+            font-size: clamp(13px, 1.5vw, 14px);
             color: #475569;
         }
 
         .video-wrapper {
             width: 100%;
+            max-width: 680px;
             background: #090d16;
-            border-radius: 14px;
+            border-radius: 12px;
             overflow: hidden;
             border: 1px solid #1e293b;
         }
@@ -77,47 +84,46 @@
         .video-wrapper video {
             display: block;
             width: 100%;
-            max-height: 440px;
+            height: clamp(190px, 42dvh, 360px);
+            object-fit: contain;
             margin: 0 auto;
             background: #000000;
         }
 
         .crafts-bar {
-            margin-top: 18px;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 8px;
+            gap: 6px;
+            max-width: 740px;
         }
 
         .craft-pill {
-            font-size: 12px;
+            font-size: 11.5px;
             font-weight: 600;
             background: #f1f5f9;
             color: #334155;
             border: 1px solid #e2e8f0;
-            padding: 5px 11px;
+            padding: 3px 10px;
             border-radius: 999px;
         }
 
         .ad-footer {
-            margin-top: 20px;
-            font-size: 13px;
+            margin: 0;
+            font-size: 12.5px;
+            font-weight: 600;
             color: #64748b;
         }
 
         @media (max-width: 600px) {
             .ad-card {
-                padding: 20px 16px;
-                border-radius: 16px;
+                padding: 14px 12px;
+                border-radius: 14px;
+                gap: 8px;
             }
 
-            .ad-title {
-                font-size: 22px;
-            }
-
-            .ad-subtitle {
-                font-size: 14px;
+            .video-wrapper video {
+                height: clamp(170px, 34dvh, 260px);
             }
         }
     </style>
